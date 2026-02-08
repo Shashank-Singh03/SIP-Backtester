@@ -1,0 +1,12 @@
+[project]
+name = "sip-backtester"
+version = "1.0.0"
+description = "India-focused SIP and Mutual Fund Backtesting Platform"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
